@@ -1,0 +1,61 @@
+=== ls -la ~ ===
+total 72
+drwxr-x--- 9 sahil sahil 4096 Dec  3 07:15 .
+drwxr-xr-x 3 root  root  4096 Sep 10 10:02 ..
+-rw------- 1 sahil sahil 3133 Nov 17 15:24 .bash_history
+-rw-r--r-- 1 sahil sahil  220 Sep 10 10:02 .bash_logout
+-rw-r--r-- 1 sahil sahil 3771 Sep 10 10:02 .bashrc
+drwxr-x--- 4 sahil sahil 4096 Sep 10 10:05 .cache
+drwxr-x--- 4 sahil sahil 4096 Nov 17 14:49 .config
+-rw-r--r-- 1 sahil sahil   62 Dec  3 07:14 .gitconfig
+-rw------- 1 sahil sahil   20 Oct  6 09:30 .lesshst
+drwxr-xr-x 3 sahil sahil 4096 Oct  6 09:07 .local
+-rw-rw-r-- 1 sahil sahil    0 Dec  3 06:48 .motd_shown
+-rw-r--r-- 1 sahil sahil  807 Sep 10 10:02 .profile
+-rw------- 1 sahil sahil 1010 Oct  6 09:22 .viminfo
+drwxr-xr-x 7 sahil sahil 4096 Dec  3 07:15 DeveloperPortfolio
+-rw-r--r-- 1 sahil sahil   27 Oct 29 08:04 appajappajo.text
+drwxr-xr-x 3 sahil sahil 4096 Nov 17 14:07 cse103_lab
+drwxr-xr-x 2 sahil sahil 4096 Oct 29 08:01 dataS
+-rw-r--r-- 1 sahil sahil    9 Oct 29 08:13 dt.txt
+drwxr-xr-x 2 sahil sahil 4096 Oct  6 10:12 playground
+
+=== ps aux | head -10 ===
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  24296 14316 ?        Ss   08:12   0:02 /sbin/init
+root           2  0.0  0.0   3072  1664 ?        Sl   08:12   0:00 /init
+root           7  0.0  0.0   3072  1792 ?        Sl   08:12   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          50  0.0  0.1  50384 15872 ?        S<s  08:12   0:00 /usr/lib/systemd/systemd-journald
+systemd+      87  0.0  0.1  22524 13952 ?        Ss   08:12   0:00 /usr/lib/systemd/systemd-resolved
+root          96  0.0  0.1  35160 11648 ?        Ss   08:12   0:02 /usr/lib/systemd/systemd-udevd
+root         119  0.0  0.0   2880  1792 ?        Ss   08:12   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         120  0.0  0.0   4464  2944 ?        Ss   08:12   0:00 /usr/sbin/cron -f -P
+message+     121  0.0  0.0   8808  4864 ?        Ss   08:12   0:00 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+
+=== df -h ===
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.9G     0  3.9G   0% /usr/lib/modules/6.6.87.2-microsoft-standard-WSL2
+none            3.9G  4.0K  3.9G   1% /mnt/wsl
+drivers         219G  192G   28G  88% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.9G  954G   1% /
+none            3.9G  120K  3.9G   1% /mnt/wslg
+none            3.9G     0  3.9G   0% /usr/lib/wsl/lib
+rootfs          3.9G  2.7M  3.9G   1% /init
+none            3.9G  532K  3.9G   1% /run
+none            3.9G     0  3.9G   0% /run/lock
+none            3.9G     0  3.9G   0% /run/shm
+none            3.9G   76K  3.9G   1% /mnt/wslg/versions.txt
+none            3.9G   76K  3.9G   1% /mnt/wslg/doc
+C:\             219G  192G   28G  88% /mnt/c
+D:\             932G  123G  809G  14% /mnt/d
+tmpfs           3.9G     0  3.9G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+none            1.0M     0  1.0M   0% /run/credentials/console-getty.service
+tmpfs           782M   12K  782M   1% /run/user/1000
+
+=== free -h ===
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       576Mi       6.6Gi       3.7Mi       631Mi       7.1Gi
+Swap:          2.0Gi          0B       2.0Gi
