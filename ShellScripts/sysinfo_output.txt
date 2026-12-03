@@ -1,5 +1,5 @@
 ==============================================
-System Report | Name: SAHIL KUMAR | Roll No: 2601420009 | Date: Thu Dec  3 09:49:27 UTC 2026
+System Report | Name: SAHIL KUMAR | Roll No: 2601420009 | Date: Thu Dec  3 16:48:02 UTC 2026
 ==============================================
 
 --- CPU ---
@@ -8,12 +8,12 @@ Cores: 4
 
 --- Memory ---
 Total: 7.6Gi
-Used:  555Mi
+Used:  595Mi
 
 --- Top 3 Processes by CPU ---
 USER         PID      %CPU   COMMAND
 systemd+     87       0.0    systemd-resolve
 syslog       182      0.0    rsyslogd
-sahil        2023     0.0    awk
+sahil        3257     0.0    git
 
 Report generated successfully.
