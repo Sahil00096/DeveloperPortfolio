@@ -16,3 +16,4 @@ Beginner Developer Ecosystem Portfolio for my CS Fundamentals capstone.
 
 - GitHub: https://github.com/Sahil00096
 - LinkedIn: https://www.linkedin.com/in/sahil-kumar-753480430/
+- Live site: https://sahil00096.github.io/DeveloperPortfolio
