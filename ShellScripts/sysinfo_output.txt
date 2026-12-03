@@ -1,0 +1,19 @@
+==============================================
+System Report | Name: SAHIL KUMAR | Roll No: 2601420009 | Date: Thu Dec  3 09:49:27 UTC 2026
+==============================================
+
+--- CPU ---
+Model: 11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz
+Cores: 4
+
+--- Memory ---
+Total: 7.6Gi
+Used:  555Mi
+
+--- Top 3 Processes by CPU ---
+USER         PID      %CPU   COMMAND
+systemd+     87       0.0    systemd-resolve
+syslog       182      0.0    rsyslogd
+sahil        2023     0.0    awk
+
+Report generated successfully.
